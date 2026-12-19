@@ -1,42 +1,102 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8f2e8">
-<meta name="description" content="MikPaw — thoughtfully curated dog walking, play and grooming essentials. Happiness in Every Paw.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f2e8">
+<meta name="description" content="MikPaw — thoughtfully selected lifestyle essentials for dogs and cats. Happiness in Every Paw.">
 <title>MikPaw | Happiness in Every Paw</title>
 <style>
-:root{--cream:#f8f2e8;--paper:#fffdf8;--ink:#352b25;--muted:#766a60;--orange:#d97843;--teal:#547b70;--line:#e9dfd2}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Nunito,"Avenir Next",system-ui,sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}.announcement{background:var(--teal);color:white;text-align:center;padding:8px;font-size:13px}header{position:sticky;top:0;background:#fffdf8ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:27px;font-weight:950;letter-spacing:-1px}.paw{display:inline-grid;place-items:center;background:var(--orange);color:white;border-radius:13px;width:38px;height:38px;margin-right:8px}.navlinks{display:flex;gap:25px;font-size:14px;font-weight:800;color:var(--muted)}.btn{display:inline-block;background:var(--orange);color:white;border:0;border-radius:30px;padding:12px 19px;font-weight:900;cursor:pointer}.btn:hover{filter:brightness(.92)}.hero{background:var(--cream)}.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:38px;padding:65px 0}.eyebrow{color:var(--teal);font-size:12px;font-weight:950;text-transform:uppercase;letter-spacing:.15em}.hero h1{font-size:clamp(42px,6vw,68px);line-height:1.04;letter-spacing:-.05em;margin:14px 0}.hero h1 em{font-style:normal;color:var(--orange)}.hero p{font-size:18px;color:var(--muted);max-width:500px}.hero-art{min-height:350px;border-radius:30px;background:#e9d9c6;display:grid;place-items:center;position:relative;overflow:hidden}.hero-art:before{content:"";position:absolute;width:280px;height:280px;background:#f9eee0;border-radius:50%}.dog{font-size:180px;position:relative;filter:drop-shadow(0 12px 10px #50351d22)}.art-label{position:absolute;bottom:18px;left:18px;background:white;padding:9px 14px;border-radius:12px;font-size:13px;font-weight:900}section{padding:68px 0}.head{text-align:center;max-width:650px;margin:0 auto 32px}.head h2{font-size:clamp(29px,4vw,41px);letter-spacing:-.04em;line-height:1.1;margin:10px 0}.head p,.muted{color:var(--muted)}.categories,.kits{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.category,.kit{padding:23px;border:1px solid var(--line);border-radius:20px;background:white}.category .icon{font-size:30px;background:var(--cream);width:55px;height:55px;display:grid;place-items:center;border-radius:17px}.category p,.kit p{color:var(--muted);font-size:14px}.products{background:#fbf8f2}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.product{border:1px solid var(--line);border-radius:18px;background:white;overflow:hidden}.product-art{height:145px;background:var(--cream);display:grid;place-items:center;font-size:62px}.product-body{padding:14px}.tag{font-size:10px;color:var(--teal);font-weight:950;letter-spacing:.12em}.product h3{font-size:15px;margin:5px 0}.product p{font-size:12px;color:var(--muted);min-height:36px}.price-row{display:flex;align-items:center;justify-content:space-between;gap:6px}.price{font-weight:950;font-size:17px}.small-btn{border:0;border-radius:20px;background:var(--cream);padding:8px 11px;font-weight:850;cursor:pointer}.kit{background:var(--cream)}.kit:nth-child(2){background:#edf3ef}.kit:nth-child(3){background:#f7eee7}.kit .icon{font-size:38px}.kit h3{margin:8px 0}.kit-price{font-size:24px;font-weight:950;margin:12px 0}.promise{background:var(--teal);color:white}.promise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;text-align:center}.promise-grid .icon{font-size:30px}.promise p{color:#e2ece7;font-size:14px}.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:38px;align-items:center}.about-card{background:var(--cream);border-radius:25px;text-align:center;padding:35px}.about-card .big{font-size:80px}.about h2{font-size:37px;line-height:1.1;letter-spacing:-.04em}.cta{background:var(--cream);border-radius:25px;text-align:center;padding:55px 20px}.cta h2{font-size:38px;margin:8px}.cta p{color:var(--muted);max-width:540px;margin:0 auto 20px}.notice{text-align:center;color:var(--muted);font-size:12px;margin-top:18px}footer{background:#302820;color:#f8f2e8;padding:30px 0}.foot{display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}.foot small{color:#c9bdb0}.footlinks{display:flex;gap:18px;font-size:13px}@media(max-width:800px){.hero-grid,.about{grid-template-columns:1fr}.product-grid{grid-template-columns:repeat(2,1fr)}.navlinks{gap:12px}.hero-art{min-height:280px}}@media(max-width:560px){.navlinks{display:none}.categories,.kits,.promise-grid{grid-template-columns:1fr}.hero-grid{padding:45px 0}.hero h1{font-size:45px}section{padding:52px 0}.product-grid{gap:10px}.product-art{height:120px}.product-body{padding:10px}}
-</style></head>
+:root{--cream:#f8f2e8;--paper:#fffdf8;--ink:#352b25;--muted:#766a60;--orange:#d97843;--teal:#547b70;--line:#e9dfd2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Nunito,"Avenir Next",system-ui,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+.announcement{background:var(--teal);color:white;text-align:center;padding:8px;font-size:13px}
+header{position:sticky;top:0;background:#fffdf8ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:27px;font-weight:950;letter-spacing:-1px}.paw{display:inline-grid;place-items:center;background:var(--orange);color:white;border-radius:13px;width:38px;height:38px;margin-right:8px}
+.navlinks{display:flex;gap:25px;font-size:14px;font-weight:800;color:var(--muted)}.btn{display:inline-block;background:var(--orange);color:white;border:0;border-radius:30px;padding:12px 19px;font-weight:900;cursor:pointer}.btn:hover{filter:brightness(.92)}
+.hero{background:var(--cream)}.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:38px;padding:65px 0}.eyebrow{color:var(--teal);font-size:12px;font-weight:950;text-transform:uppercase;letter-spacing:.15em}
+.hero h1{font-size:clamp(42px,6vw,68px);line-height:1.04;letter-spacing:-.05em;margin:14px 0}.hero h1 em{font-style:normal;color:var(--orange)}.hero p{font-size:18px;color:var(--muted);max-width:500px}
+.hero-art{min-height:350px;border-radius:30px;background:#e9d9c6;display:grid;place-items:center;position:relative;overflow:hidden}.hero-art:before{content:"";position:absolute;width:280px;height:280px;background:#f9eee0;border-radius:50%}.pets{font-size:150px;position:relative;filter:drop-shadow(0 12px 10px #50351d22)}.art-label{position:absolute;bottom:18px;left:18px;background:white;padding:9px 14px;border-radius:12px;font-size:13px;font-weight:900}
+section{padding:68px 0}.head{text-align:center;max-width:650px;margin:0 auto 32px}.head h2{font-size:clamp(29px,4vw,41px);letter-spacing:-.04em;line-height:1.1;margin:10px 0}.head p,.muted{color:var(--muted)}
+.category-intro{display:grid;grid-template-columns:1fr 1fr;gap:18px}.category-card{border:1px solid var(--line);border-radius:22px;padding:28px;background:#fff}.category-card:nth-child(2){background:#edf3ef}.category-card .emoji{font-size:48px}.category-card h3{font-size:25px;margin:8px 0 3px}.category-card p{color:var(--muted);margin:0 0 16px}
+.products{background:#fbf8f2}.section-title{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:22px}.section-title h2{font-size:34px;letter-spacing:-.04em;margin:5px 0}.section-title p{color:var(--muted);margin:0}
+.product-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}.product{border:1px solid var(--line);border-radius:18px;background:white;overflow:hidden}.product-art{height:135px;background:var(--cream);display:grid;place-items:center;font-size:58px}.product-body{padding:13px}.tag{font-size:10px;color:var(--teal);font-weight:950;letter-spacing:.12em}.product h3{font-size:15px;line-height:1.3;margin:5px 0}.product p{font-size:12px;color:var(--muted);min-height:48px;margin:5px 0 10px}.price-row{display:flex;align-items:center;justify-content:space-between;gap:6px}.price{font-weight:950;font-size:17px}.small-btn{border:0;border-radius:20px;background:var(--cream);padding:8px 10px;font-weight:850;cursor:pointer}
+.cat-section{background:#fff}.cat-section .product-art{background:#f2eee8}.dog-section{background:#fbf8f2}
+.promise{background:var(--teal);color:white}.promise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;text-align:center}.promise-grid .icon{font-size:30px}.promise p{color:#e2ece7;font-size:14px}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:38px;align-items:center}.about-card{background:var(--cream);border-radius:25px;text-align:center;padding:35px}.about-card .big{font-size:80px}.about h2{font-size:37px;line-height:1.1;letter-spacing:-.04em}
+.cta{background:var(--cream);border-radius:25px;text-align:center;padding:55px 20px}.cta h2{font-size:38px;margin:8px}.cta p{color:var(--muted);max-width:540px;margin:0 auto 20px}
+.notice{text-align:center;color:var(--muted);font-size:12px;margin-top:18px}footer{background:#302820;color:#f8f2e8;padding:30px 0}.foot{display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}.foot small{color:#c9bdb0}.footlinks{display:flex;gap:18px;font-size:13px}
+@media(max-width:900px){.product-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.hero-grid,.about{grid-template-columns:1fr}.navlinks{gap:12px}.hero-art{min-height:270px}.product-grid{grid-template-columns:repeat(2,1fr)}.section-title{display:block}.category-intro{grid-template-columns:1fr}}
+@media(max-width:560px){.navlinks{display:none}.hero-grid{padding:45px 0}.hero h1{font-size:45px}section{padding:52px 0}.product-grid{gap:10px}.product-art{height:115px}.product-body{padding:10px}.promise-grid{grid-template-columns:1fr;gap:12px}}
+</style>
+</head>
 <body>
-<div class="announcement">Thoughtfully picked essentials for happier dogs · Gurgaon &amp; Delhi NCR</div>
-<header><div class="wrap nav"><a class="brand" href="#"><span class="paw">🐾</span>mikpaw</a><nav class="navlinks"><a href="#shop">Shop</a><a href="#kits">Curated kits</a><a href="#story">Our story</a></nav><a class="btn" id="topWA" href="#">Shop on WhatsApp ↗</a></div></header>
+<div class="announcement">Thoughtfully picked essentials for dogs & cats · Gurgaon &amp; Delhi NCR</div>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="paw">🐾</span>mikpaw</a>
+<nav class="navlinks"><a href="#dogs">Dogs</a><a href="#cats">Cats</a><a href="#story">Our story</a></nav>
+<a class="btn" href="https://wa.me/918510091070?text=Hi%20MikPaw!%20I%27d%20like%20to%20know%20more%20about%20your%20products." target="_blank" rel="noopener">WhatsApp us ↗</a>
+</div></header>
 <main>
-<section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">For the love of dogs</div><h1>Little things.<br><em>Happier paws.</em></h1><p>Thoughtfully curated walking, play and grooming essentials to make everyday life with your dog a little easier and a lot more joyful.</p><p><a class="btn" href="#shop">Explore the collection</a> &nbsp; <a href="#kits"><strong>Find a ready-made kit →</strong></a></p></div><div class="hero-art"><div class="dog">🐶</div><div class="art-label">Made for everyday adventures ✨</div></div></div></section>
-<section><div class="wrap"><div class="head"><div class="eyebrow">Shop by moment</div><h2>Everyday essentials, thoughtfully chosen</h2><p>Useful picks for walks, playtime and feel-good care.</p></div><div class="categories"><a class="category" href="#shop"><div class="icon">🦮</div><h3>Walk</h3><p>Harnesses, collars, leashes and on-the-go essentials.</p></a><a class="category" href="#shop"><div class="icon">🧸</div><h3>Play</h3><p>Toys and simple ways to keep curious noses busy.</p></a><a class="category" href="#shop"><div class="icon">🫧</div><h3>Groom</h3><p>Brushes, gloves and towels for everyday care.</p></a></div></div></section>
-<section class="products" id="shop"><div class="wrap"><div class="head"><div class="eyebrow">The launch collection</div><h2>Good things for good dogs</h2><p>Our starter edit of practical dog lifestyle essentials. Ask us about sizes and availability.</p></div><div class="product-grid" id="products"></div><p class="notice">Launch catalogue and indicative prices. Confirm stock, size and final price with MikPaw before payment.</p></div></section>
-<section id="kits"><div class="wrap"><div class="head"><div class="eyebrow">A little bundle of joy</div><h2>Curated kits</h2><p>Easy combinations for everyday dog-parent moments.</p></div><div class="kits" id="kitsGrid"></div></div></section>
-<section class="promise"><div class="wrap promise-grid"><div><div class="icon">🔎</div><h3>Thoughtfully selected</h3><p>Useful everyday products, chosen with care.</p></div><div><div class="icon">💬</div><h3>Helpful guidance</h3><p>Ask us about sizing, product details and availability.</p></div><div><div class="icon">📦</div><h3>Personal service</h3><p>We confirm every order before dispatch.</p></div></div></section>
-<section id="story"><div class="wrap about"><div class="about-card"><div class="big">🐾</div><div class="eyebrow">Meet MikPaw</div><h3>Happiness in Every Paw</h3></div><div><div class="eyebrow">Our little promise</div><h2>For the everyday moments that mean everything.</h2><p class="muted">MikPaw is a growing dog lifestyle brand built around the simple joy of caring for our four-legged companions. We are starting small, listening to dog parents and bringing together practical accessories for walks, play and grooming.</p><p class="muted">Have a product request or a question? We would love to hear from you.</p><a class="btn" id="storyWA" href="#">Talk to MikPaw</a></div></div></section>
-<section><div class="wrap"><div class="cta"><div class="eyebrow">Let's make tails wag</div><h2>Find your dog's new favourite.</h2><p>Tell us what you are looking for. We'll help you choose the right product and confirm availability before you order.</p><a class="btn" id="bottomWA" href="#">Chat with us on WhatsApp ↗</a></div></div></section>
-</main><footer><div class="wrap foot"><div><a class="brand" href="#"><span class="paw">🐾</span>mikpaw</a><br><small>Happiness in Every Paw.</small></div><div class="footlinks"><a id="instagram" href="#">Instagram</a><a id="footerWA" href="#">WhatsApp</a></div><small>© <span id="year"></span> MikPaw. All rights reserved.</small></div></footer>
+<section class="hero"><div class="wrap hero-grid"><div>
+<div class="eyebrow">For every kind of paw</div><h1>Little things.<br><em>Happier paws.</em></h1>
+<p>Thoughtfully selected lifestyle essentials for your dogs and cats — for playtime, everyday care and all the little moments in between.</p>
+<p><a class="btn" href="#shop">Explore the collection</a> &nbsp; <a href="#story"><strong>Meet MikPaw →</strong></a></p>
+</div><div class="hero-art"><div class="pets">🐶 🐱</div><div class="art-label">Made with love for furry family ✨</div></div></div></section>
+
+<section id="shop"><div class="wrap"><div class="head"><div class="eyebrow">Find their favourites</div><h2>Shop by companion</h2><p>Two simple collections, thoughtfully chosen for your four-legged family.</p></div>
+<div class="category-intro">
+<a class="category-card" href="#dogs"><div class="emoji">🐶</div><h3>For Dogs</h3><p>Walk, play and grooming essentials for happy dogs.</p><span class="btn">Explore dog products →</span></a>
+<a class="category-card" href="#cats"><div class="emoji">🐱</div><h3>For Cats</h3><p>Play, comfort and everyday care for curious cats.</p><span class="btn">Explore cat products →</span></a>
+</div></div></section>
+
+<section class="products dog-section" id="dogs"><div class="wrap">
+<div class="section-title"><div><div class="eyebrow">The dog collection</div><h2>For our dog friends 🐶</h2><p>Five practical picks to get MikPaw started.</p></div><a class="btn" href="https://wa.me/918510091070?text=Hi%20MikPaw!%20Please%20share%20your%20dog%20products." target="_blank" rel="noopener">Ask about dog products</a></div>
+<div class="product-grid" id="dogProducts"></div>
+</div></section>
+
+<section class="products cat-section" id="cats"><div class="wrap">
+<div class="section-title"><div><div class="eyebrow">The cat collection</div><h2>For our cat friends 🐱</h2><p>Five fun and useful picks for feline companions.</p></div><a class="btn" href="https://wa.me/918510091070?text=Hi%20MikPaw!%20Please%20share%20your%20cat%20products." target="_blank" rel="noopener">Ask about cat products</a></div>
+<div class="product-grid" id="catProducts"></div>
+</div></section>
+
+<section class="promise"><div class="wrap promise-grid">
+<div><div class="icon">🔎</div><h3>Thoughtfully selected</h3><p>Useful everyday products, chosen with care.</p></div>
+<div><div class="icon">💬</div><h3>Helpful guidance</h3><p>Ask us about product details and suitability.</p></div>
+<div><div class="icon">📦</div><h3>Personal service</h3><p>We confirm availability and order details before dispatch.</p></div>
+</div></section>
+
+<section id="story"><div class="wrap about">
+<div class="about-card"><div class="big">🐾</div><div class="eyebrow">Meet MikPaw</div><h3>Happiness in Every Paw</h3></div>
+<div><div class="eyebrow">Our little promise</div><h2>For the everyday moments that mean everything.</h2>
+<p class="muted">MikPaw is a growing pet lifestyle brand built around the simple joy of caring for our furry companions. We are starting with a focused collection for dogs and cats, listening to pet parents and adding products thoughtfully.</p>
+<p class="muted">Have a question or a product request? We'd love to hear from you.</p>
+<a class="btn" href="https://wa.me/918510091070?text=Hi%20MikPaw!%20I%20have%20a%20question." target="_blank" rel="noopener">Talk to MikPaw</a></div>
+</div></section>
+<section><div class="wrap"><div class="cta"><div class="eyebrow">Let's make tails wag</div><h2>Something lovely for every paw.</h2><p>Tell us what your pet needs. We'll help you choose a product and confirm availability before you order.</p>
+<a class="btn" href="https://wa.me/918510091070?text=Hi%20MikPaw!%20I'd%20like%20to%20place%20an%20enquiry." target="_blank" rel="noopener">Chat with us on WhatsApp ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><a class="brand" href="#"><span class="paw">🐾</span>mikpaw</a><br><small>Happiness in Every Paw.</small></div><div class="footlinks"><a href="#dogs">Dogs</a><a href="#cats">Cats</a><a href="https://wa.me/918510091070" target="_blank" rel="noopener">WhatsApp</a></div><small>© <span id="year"></span> MikPaw. All rights reserved.</small></div></footer>
 <script>
-// BEFORE PUBLISHING: replace these two placeholders with your real details.
-const CONFIG={whatsappNumber:"91XXXXXXXXXX",instagramUrl:"https://www.instagram.com/YOUR_INSTAGRAM_HANDLE/"};
-const products=[
-{name:"Adjustable Padded Harness",cat:"WALK",desc:"Everyday walking essential. Ask us for size guidance.",price:599,icon:"🦮"},
-{name:"Reflective Dog Leash",cat:"WALK",desc:"A practical leash for daily walks and evening outings.",price:349,icon:"🪢"},
-{name:"Everyday Collar",cat:"WALK",desc:"Adjustable collar. Confirm neck measurement first.",price:299,icon:"🐕"},
-{name:"Collapsible Travel Bowl",cat:"WALK",desc:"A handy bowl for water breaks on the go.",price:249,icon:"🥣"},
-{name:"Portable Dog Water Bottle",cat:"WALK",desc:"A travel-friendly hydration option for adventures.",price:399,icon:"🚰"},
-{name:"Rope Tug Toy",cat:"PLAY",desc:"For supervised tug and interactive play.",price:199,icon:"🧶"},
-{name:"Rubber Chew Toy",cat:"PLAY",desc:"Choose a suitable size; supervise and inspect regularly.",price:299,icon:"🦴"},
-{name:"Grooming Glove",cat:"GROOM",desc:"A simple accessory for routine coat care.",price:199,icon:"🧤"},
-{name:"Grooming Brush",cat:"GROOM",desc:"Everyday brushing tool; suitability depends on coat type.",price:299,icon:"🪮"},
-{name:"Pet Towel",cat:"GROOM",desc:"A handy towel for post-walk or bath-time drying.",price:349,icon:"🛁"}];
-const kits=[{name:"Everyday Walk Kit",items:"Harness + leash + collapsible bowl",price:1099,icon:"🦮",desc:"A handy set for daily walks and little adventures."},{name:"Home Grooming Kit",items:"Grooming glove + brush + pet towel",price:749,icon:"🫧",desc:"Three practical picks for your dog's care routine."},{name:"Playtime Kit",items:"Rope toy + rubber chew toy + travel bowl",price:699,icon:"🎾",desc:"A little bundle for play breaks and everyday fun."}];
-const money=n=>"₹"+n.toLocaleString("en-IN");function wa(message){let n=CONFIG.whatsappNumber.replace(/\D/g,"");let base=n&&!n.includes("X")?`https://wa.me/${n}`:"https://wa.me/";return base+"?text="+encodeURIComponent(message)}
-document.getElementById("products").innerHTML=products.map(p=>`<article class="product"><div class="product-art">${p.icon}</div><div class="product-body"><div class="tag">${p.cat}</div><h3>${p.name}</h3><p>${p.desc}</p><div class="price-row"><span class="price">${money(p.price)}</span><button class="small-btn" data-order="${p.name}">Enquire ↗</button></div></div></article>`).join("");
-document.getElementById("kitsGrid").innerHTML=kits.map(k=>`<article class="kit"><div class="icon">${k.icon}</div><div class="tag">MIKPAW CURATED KIT</div><h3>${k.name}</h3><p>${k.desc}<br><strong>${k.items}</strong></p><div class="kit-price">${money(k.price)}</div><button class="btn" data-order="${k.name}">Enquire about kit ↗</button></article>`).join("");
-document.querySelectorAll("[data-order]").forEach(b=>b.addEventListener("click",()=>window.open(wa(`Hi MikPaw! I'm interested in the ${b.dataset.order}. Please confirm availability, sizes and delivery to my PIN code.`),"_blank","noopener")));
-["topWA","storyWA","bottomWA","footerWA"].forEach(id=>document.getElementById(id).href=wa("Hi MikPaw! I'd like to know more about your dog lifestyle products."));document.getElementById("instagram").href=CONFIG.instagramUrl;document.getElementById("year").textContent=new Date().getFullYear();
-</script></body></html>
+const dogs=[
+{name:"Adjustable Padded Harness",desc:"A comfortable everyday walking essential. Ask us for size guidance.",price:599,icon:"🦮"},
+{name:"Reflective Dog Leash",desc:"A practical leash for daily walks and evening outings.",price:349,icon:"🪢"},
+{name:"Collapsible Travel Bowl",desc:"A handy bowl for water breaks while you're out together.",price:249,icon:"🥣"},
+{name:"Rope Tug Toy",desc:"For supervised tug sessions and interactive play.",price:199,icon:"🧶"},
+{name:"Grooming Brush",desc:"An everyday brushing tool; suitability depends on coat type.",price:299,icon:"🪮"}
+];
+const cats=[
+{name:"Cat Teaser Wand",desc:"Interactive play to encourage movement and bonding.",price:149,icon:"🪶"},
+{name:"Catnip Plush Toy",desc:"A soft playtime toy. Catnip response varies between cats.",price:199,icon:"🐭"},
+{name:"Cat Grooming Brush",desc:"A gentle grooming tool; choose one suitable for your cat's coat.",price:249,icon:"🐈"},
+{name:"Collapsible Cat Tunnel",desc:"A cosy hideaway for exploring, playing and lounging.",price:499,icon:"🌀"},
+{name:"Cat Feeding Bowl",desc:"A simple everyday bowl for mealtime.",price:249,icon:"🥣"}
+];
+const money=n=>"₹"+n.toLocaleString("en-IN");
+function render(list,target,category){document.getElementById(target).innerHTML=list.map(p=>`<article class="product"><div class="product-art">${p.icon}</div><div class="product-body"><div class="tag">${category}</div><h3>${p.name}</h3><p>${p.desc}</p><div class="price-row"><span class="price">${money(p.price)}</span><button class="small-btn" data-product="${p.name}">Enquire ↗</button></div></div></article>`).join("");}
+render(dogs,"dogProducts","DOG ESSENTIAL");render(cats,"catProducts","CAT ESSENTIAL");
+document.querySelectorAll("[data-product]").forEach(b=>b.addEventListener("click",()=>{const msg=`Hi MikPaw! I'm interested in the ${b.dataset.product}. Please confirm availability, product details and delivery to my PIN code.`;window.open("https://wa.me/918510091070?text="+encodeURIComponent(msg),"_blank","noopener");}));
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body></html>
